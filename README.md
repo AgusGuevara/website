@@ -1,30 +1,13 @@
-# Welcome to my personal web page repo.
+# agusguevara.github.io/website
 
-# English 
+My personal site: who I am, where I've worked and what I work with.
 
-Having the opportunity to do some coding, I've decided to add stuff I haven't worked with before.
+A single static `index.html`, no framework and no build step, styled after
+[Dead Simple Sites](https://deadsimplesites.com). The CV lives in `cv/`.
 
-- Typescript!!
-- Vite + Shadcn/Radix components
-- Tailwind
-- Zod + React hook form
+Pushing to `main` publishes it to GitHub Pages through
+`.github/workflows/jekyll-gh-pages.yml`.
 
-Todo
-- host assets and text in backend 
+To preview it locally, open `index.html` in a browser.
 
-# Spanish
-
-Aprovechando que tengo la oportunidad de hacer algo de codigo fuera de lo laboral, aproveche y meti cosas que todavia no use.
-
-- Typescript!!
-- Vite + componentes de Shadcn/Radix
-- Tailwindcss
-- Zod + React hook form
-
-Todo
-- hostear assets y textos en backend
-
-# Visita la pagina aca
-
-[agusguevara.github.io/website](https://agusguevara.github.io/website)
-
+**Live:** [agusguevara.github.io/website](https://agusguevara.github.io/website)
