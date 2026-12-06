@@ -35,8 +35,12 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
+          # One artifact per attempt, so "Re-run" never finds two with the same name
+          name: github-pages-${{ github.run_attempt }}
           # The site is plain static files: publish the repo root as is
           path: '.'
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
+        with:
+          artifact_name: github-pages-${{ github.run_attempt }}
